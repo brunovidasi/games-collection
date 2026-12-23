@@ -70,6 +70,8 @@ header('Content-Type: text/html; charset=utf-8');
 <?php foreach (['games', 'sims_wants', 'gta', 'pokemon', 'mario', 'steam', 'psn', 'nintendo', 'xbox', 'ea', 'rockstar'] as $feed): ?>
 <link rel="preload" href="<?= e($config['api'] . $feed . '?v=' . $config['version']) ?>" as="fetch" crossorigin>
 <?php endforeach; ?>
+<?php // visitors, counted in Vidasi app's Care: no cookies, and local copies aren't counted ?>
+<script defer src="https://app.vidasi.dev/count.js"></script>
 </head>
 <body>
 
